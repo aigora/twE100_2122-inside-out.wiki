@@ -9,10 +9,5 @@ El código comienza con `void inicio()`, función dónde se localiza el menú pr
 
 foto del menu
 
+Para las opciones de los laberintos diseñados previamente, en cada caso, el código abrirá el fichero del laberinto correspondiente. Para ello se ha utilizado la función `void lectura_de_fichero(int n)`. En el caso de elegir la opción de crear el laberinto se utilizará la función `void llama_funciones(char matriz[F][C], char matrizaux[F][C])`que llamará a las funciones principales que son necesarias para elaborar el laberinto.
 
-
-
-
-Void llama_funciones
-
-Función que permite llamar a las fun iones principales del programa
