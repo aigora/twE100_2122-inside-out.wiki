@@ -14,7 +14,25 @@ Para las opciones de los laberintos diseñados previamente, en cada caso, el có
 `void crear_laberinto'(char matriz[F][C], char matrizaux[F][C])`
 
 Función que crea una plantilla en blanco, indica con `&` la entrada del laberinto y rellena automáticamente con 0 lo demás.
-El usuario elabora su juego mediante coordenadas. Introduce el numero de fila y columna (en ese orden) donde quiere comenzar y luego indica lo que quiere colocar (punto, tamaño de fila o columna). A medida que se crea el juego se imprime por pantalla los las filas y columnas introducidas por medio de la función `void Imprime_laberinto(char matriz[F][C])`. Se podrá dará la opción de deshacer el último bloque creado, pero no más de una vez. Una vez acabado el diseño del se pulsará el número 111 y se mostrará el laberinto obtenido.
+El usuario elabora su juego mediante coordenadas. Introduce el numero de fila y columna (en ese orden) donde quiere comenzar y luego indica lo que quiere colocar (punto, tamaño de fila o columna). A medida que se crea el juego se imprime por pantalla los las filas y columnas introducidas por medio de la función `void imprime_matriz(char matriz[F][C])`. Se podrá dará la opción de deshacer el último bloque creado, pero no más de una vez. Una vez acabado el diseño del se pulsará el número 111 y se mostrará el laberinto obtenido con la función `void imprime_matriz(char matriz[F][C])
+
+
+`void copia_en_fichero(char matriz[F][C])`
+
+
+`void movimiento (int matriz[100][100], int fil, int col)`
+Función que permite el movimiento dentro del laberinto mediante las teclas las teclas w,a,s y d.
+Es importante destacar que debido a la incompatibilidad de sistemas entre los miembro del grupo, se han tenido que buscar diferentes alternativas para el movimiento. Una de las librerías mas sencillas (conio.h) para realizar esta parte no ha sido posible utilizarla debido a que solo funciona en dispositivos con sistema operativo windows, por ello se ha utilizado …
+
+
+
+
+
+
+
+
+
+
 
 
 
