@@ -5,7 +5,7 @@ Además se dará la posibilidad de crear laberintos propios y personalizarlos de
 
 Para la ejecución del programa se han utilizado una serie de funciones esenciales:
 
-El código comienza con `void inicio()`, función dónde se localiza el menú principal del programa.Allí encontraras distintos laberintos y la opción de diseñar un laberinto propio.
+El código comienza con `void inicio()`, función dónde se localiza el menú principal del programa. Allí se encuentran los distintos laberintos y la opción de diseñar un laberinto propio.
 
 foto del menu
 
