@@ -14,7 +14,7 @@ Para las opciones de los laberintos diseñados previamente, en cada caso, el có
 `void crear_laberinto'(char matriz[F][C], char matrizaux[F][C])`
 
 Función que crea una plantilla en blanco, indica con `&` la entrada del laberinto y rellena automáticamente con 0 lo demás.
-El usuario elabora su juego mediante coordenadas. Introduce el numero de fila y columna (en ese orden) donde quiere comenzar y luego indica lo que quiere colocar (punto, tamaño de fila o columna). A medida que se crea el juego se imprime por pantalla los las filas y columnas introducidas por medio de la función `void imprime_matriz(char matriz[F][C])`. 
+El usuario elabora su juego mediante coordenadas. Introduce el numero de fila y columna (en ese orden) donde quiere comenzar y luego indica lo que quiere colocar (punto, tamaño de fila o columna). A medida que se crea el juego se imprime por pantalla las filas y columnas introducidas por medio de la función `void imprime_matriz(char matriz[F][C])`. 
 
 ![](https://github.com/aigora/twE100_2122-inside-out/blob/master/fotos/Captura%20de%20pantalla%202022-05-26%20a%20las%2017.05.04.png)
 
