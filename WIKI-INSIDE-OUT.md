@@ -26,12 +26,6 @@ El usuario tiene la opción de deshacer el último bloque creado en caso de equi
 
 A continuación, por medio de la función `void copia_en_fichero(char matriz[F][C])`el programa nos preguntará donde queremos guardar el laberinto creado. Hay 6 ficheros disponibles para guardarlo, en los cuatro primeros ya vienen almacenados por defecto laberintos que hemos creado nosotros, mientras que los ficheros laberinto 5.txt y laberinto 6.txt se dejan vacíos para que el usuario pueda experimentar creando sus laberintos sin tener que eliminar los laberintos predeterminados. El programa está hecho de forma que es fácil de ampliar el número de ficheros disponibles para así aumentar el número de laberintos que ofrece el juego. 
 
-
-`void movimiento (int matriz[100][100], int fil, int col)`
-
-Función que permite el movimiento dentro del laberinto mediante las teclas las teclas w,a,s y d.
-Es importante destacar que debido a la incompatibilidad de sistemas entre los miembro del grupo, se han tenido que buscar diferentes alternativas para el movimiento. Una de las librerías mas sencillas (conio.h) para realizar esta parte no ha sido posible utilizarla debido a que solo funciona en dispositivos con sistema operativo windows, por ello se ha utilizado …
-
 **RESOLUCIÓN DE LABERINTO**
 
 Para las opciones de los laberintos diseñados previamente, en cada caso, el código abrirá el fichero del laberinto correspondiente, mediante la función `void lectura_de_fichero(int n)` e imprimirá el laberinto en pantalla. Luego, dentro de la misma función, se ejecutará la función encargada del movimiento `void movimiento (int matriz[100][100], int fil, int col)`. 
