@@ -25,6 +25,7 @@ El usuario tiene la opción de deshacer el último bloque creado en caso de equi
 ![](https://github.com/aigora/twE100_2122-inside-out/blob/master/fotos/Captura%20de%20pantalla%202022-05-26%20a%20las%2016.30.33.png)
 
 A continuación, por medio de la función `void copia_en_fichero(char matriz[F][C])`el programa nos preguntará donde queremos guardar el laberinto creado. Hay 6 ficheros disponibles para guardarlo, en los cuatro primeros ya vienen almacenados por defecto laberintos que hemos creado nosotros, mientras que los ficheros laberinto 5.txt y laberinto 6.txt se dejan vacíos para que el usuario pueda experimentar creando sus laberintos sin tener que eliminar los laberintos predeterminados. El programa está hecho de forma que es fácil de ampliar el número de ficheros disponibles para así aumentar el número de laberintos que ofrece el juego. 
+
 El tamaño del laberinto se elige cambiando dentro del programa el número de filas y columnas _#define F_ y _#define C_.
 
 **RESOLUCIÓN DE LABERINTO**
