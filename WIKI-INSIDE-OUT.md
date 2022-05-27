@@ -7,7 +7,7 @@ Para la ejecución del programa se han utilizado una serie de funciones:
 
 El código comienza con `void inicio()`, función dónde se localiza el menú principal del programa. Allí se encuentran los distintos laberintos y la opción de diseñar un laberinto propio.
 
-![](https://github.com/aigora/twE100_2122-inside-out/blob/master/fotos/Captura%20de%20pantalla%202022-05-26%20a%20las%2014.08.52.png)
+![](https://github.com/aigora/twE100_2122-inside-out/blob/master/fotos/Captura%20de%20pantalla%202022-05-26%20a%20las%2017.00.23.png)
 
 Para las opciones de los laberintos diseñados previamente, en cada caso, el código abrirá el fichero del laberinto correspondiente, mediante la función `void lectura_de_fichero(int n)`. En el caso de elegir la opción de crear el laberinto se utilizará la función `void llama_funciones(char matriz[F][C], char matrizaux[F][C])`que llamará a las funciones principales que son necesarias para elaborar el laberinto.
 
