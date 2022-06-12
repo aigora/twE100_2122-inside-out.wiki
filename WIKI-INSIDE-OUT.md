@@ -3,7 +3,7 @@
 
 
 ¡Bienvenidos a la wiki de inside out!
-Este juego cuenta con tres funcionalidades distintas que están relacionadas entre sí y que explicaran a continuación:
+Este juego cuenta con tres funcionalidades distintas que están relacionadas entre sí y que se explicaran a continuación:
 1. Creación del laberinto.
 2. Resolución del laberinto.
 3. Estadísticas de juego.
