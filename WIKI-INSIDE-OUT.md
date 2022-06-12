@@ -50,7 +50,7 @@ El programa leerá el fichero seleccionado y comenzará el juego. El jugador, re
 <img width="304" alt="Captura de Pantalla 2022-06-12 a las 19 54 43" src="https://user-images.githubusercontent.com/101390716/173246555-38e86bc3-0f51-4562-b74f-e62ea349c02e.png">
 
 El juego termina cuando el jugador consigue llegar a la salida.
-# Estadísticas de juego
+# ESTADÍSTICAS DE JUEGO
 
 
 
