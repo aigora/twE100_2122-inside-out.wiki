@@ -66,6 +66,7 @@ La librería liblab.h tiene tres funciones:
 1. void copiamatriz(int fil, int col, char* m1, char* m2)
 2. void imprime_matriz(char matriz[F][C])
 3. char leertecla() 
+
 La función leertecla ha sido adaptada para que el programa sirva tanto para windows como para mac usando variables de entorno para que el programa identifique el sistema operativo que se está usando, de esta forma se puede compilar en windows o mac sin problema.
 
 
