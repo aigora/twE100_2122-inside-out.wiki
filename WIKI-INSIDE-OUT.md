@@ -59,7 +59,14 @@ En la parte de historial de juego, que se accede desde el menú pulsando la letr
 El historial está vacío por defecto y se irá rellenando a medida que el jugador valla completando los laberintos.
 
 
+# LIBRERÍAS DEL PROGRAMA
+El programa utiliza tres librerías: <stdio.h>, <stdlib.h>, y una librería propia, <liblab.h>.
 
+La librería liblab.h tiene tres funciones:
+1. void copiamatriz(int fil, int col, char* m1, char* m2)
+2. void imprime_matriz(char matriz[F][C])
+3. char leertecla() 
+La función leertecla ha sido adaptada para que el programa sirva tanto para windows como para mac usando variables de entorno para que el programa identifique el sistema operativo que se está usando, de esta forma se puede compilar en windows o mac sin problema.
 
 
 
