@@ -23,19 +23,20 @@ El usuario tiene libertad plena para crear el laberinto, sin embargo el inicio d
 El tamaño del laberinto se modifica en la librería liblab.h modificando los defines antes de ejecutar el programa.
 
 En el repositorio se encuentran los ficheros donde se guardan los laberintos, los cuatro primeros ya tienen un laberinto creado mientras que los dos últimos (Laberinto 5.txt y Laberinto 6.txt) se han dejado vacíos para el que el usuario pueda experimentar creando su propio laberinto sin tener que cargarse los laberintos predeterminados.
-Laberinto 1.txt
+
+# Laberinto 1.txt
 
 <img width="325" alt="Captura de Pantalla 2022-06-12 a las 19 35 48" src="https://user-images.githubusercontent.com/101390716/173245853-9858ebdc-b1d1-4710-b7da-df320e34bea5.png">
 
-Laberinto 2.txt
+# Laberinto 2.txt
 
 <img width="643" alt="Captura de Pantalla 2022-06-12 a las 19 36 18" src="https://user-images.githubusercontent.com/101390716/173245874-e73697ac-8279-4bcf-add4-0306478edfc8.png">
 
-Laberinto 3.txt
+# Laberinto 3.txt
 
 <img width="431" alt="Captura de Pantalla 2022-06-12 a las 19 36 53" src="https://user-images.githubusercontent.com/101390716/173245892-d2272464-f1e9-4e70-8b74-34864748983f.png">
 
-Laberinto 4.txt
+# Laberinto 4.txt
 
 <img width="302" alt="Captura de Pantalla 2022-06-12 a las 19 37 32" src="https://user-images.githubusercontent.com/101390716/173245909-4aa81390-95a9-4fce-8938-23fb72cc9745.png">
 
