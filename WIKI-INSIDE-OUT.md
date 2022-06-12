@@ -9,6 +9,29 @@ El programa ofrece al usuario la posibilidad de crear su propio laberinto (desde
 
 <img width="343" alt="Captura de Pantalla 2022-06-12 a las 19 04 09" src="https://user-images.githubusercontent.com/101390716/173244574-c429287d-8945-4f43-9bbb-189ada9ce9ea.png">
 
+Funciona creando una especie de tablero con coordenadas donde el usuario puede ir dibujando el laberinto usando las herramientas que ofrece el   programa. Por ejemplo:
+El usuario introducirá una coordenada (una fila y una columna), después el programa le preguntará al jugador si quiere dibujar un punto , una columna, o una fila, en caso de elegir una de estas dos últimas el programa solicitará la longitud de dicha fila o columna, si se introduce una distancia más grande que la del laberinto el programa dibujará la máxima posible. A continuación, tiene 3 opciones: 
+* Borrar lo que ha dibujado previamente (pulsando 120).
+* Seguir dibujando.
+* Terminar (pulsando 111).
+En caso de terminar, el programa le pedirá al jugador que le indique dónde está el final del laberinto (primero fila, después columna), que está representado por el símbolo $. Luego el programa solicitará que se indique de qué color se desea que sea el laberinto. Por último, se le pedirá al usuario que indique en que fichero desea que se guarde el laberinto creado
+
+El usuario tiene libertad plena para crear el laberinto, sin embargo el inicio del laberinto debe encontrarse necesariamente en la fila 1, columna 2 (donde se encuentra el símbolo &).
+
+<img width="741" alt="Captura de Pantalla 2022-06-12 a las 19 14 07" src="https://user-images.githubusercontent.com/101390716/173245027-b35af2a7-9c2e-48fe-b59e-3e93f769130c.png">
+
+El tamaño del laberinto se modifica en la librería liblab.h modificando los defines antes de ejecutar el programa.
+
+En el repositorio se encuentran los ficheros donde se guardan los laberintos, los cuatro primeros ya tienen un laberinto creado mientras que los dos últimos (Laberinto 5.txt y Laberinto 6.txt) se han dejado vacíos para el que el usuario pueda experimentar creando su propio laberinto sin tener que cargarse los laberintos predeterminados.
+Laberinto 1.txt
+<img width="325" alt="Captura de Pantalla 2022-06-12 a las 19 35 48" src="https://user-images.githubusercontent.com/101390716/173245853-9858ebdc-b1d1-4710-b7da-df320e34bea5.png">
+Laberinto 2.txt
+<img width="643" alt="Captura de Pantalla 2022-06-12 a las 19 36 18" src="https://user-images.githubusercontent.com/101390716/173245874-e73697ac-8279-4bcf-add4-0306478edfc8.png">
+Laberinto 3.txt
+<img width="431" alt="Captura de Pantalla 2022-06-12 a las 19 36 53" src="https://user-images.githubusercontent.com/101390716/173245892-d2272464-f1e9-4e70-8b74-34864748983f.png">
+Laberinto 4.txt
+<img width="302" alt="Captura de Pantalla 2022-06-12 a las 19 37 32" src="https://user-images.githubusercontent.com/101390716/173245909-4aa81390-95a9-4fce-8938-23fb72cc9745.png">
+El programa está hecho de forma que es fácil aumentar el número espacios para guardar laberintos.
 ### **RESOLUCIÓN DEL LABERINTO**
 
 
