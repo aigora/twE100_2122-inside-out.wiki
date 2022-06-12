@@ -46,7 +46,11 @@ Los laberintos predeterminados se han hecho con la herramienta de crear laberint
 # **RESOLUCIÓN DEL LABERINTO**
 Desde el menú se podrá elegir que laberinto resolver (como se ha mencionado previamente, los laberintos 1-4 ya están creados mientras que los laberintos 5 y 6 se dejan vacíos para que el usuario los pueda crear).
 El programa leerá el fichero seleccionado y comenzará el juego. El jugador, representado por el símbolo &, puede moverse en cuatro direcciones (w=arriba, s=abajo, a=izquierda, d=derecha) y deberá llegar a la salida, que viene indicada por el símbolo $, con el menor número de movimientos posibles. Abajo a la izquierda hay un contador que le indica al jugador el número de movimientos que lleva. El símbolo & he decidido que no desaparezca del inicio para que se vea fácilmente cual es.
+
 <img width="304" alt="Captura de Pantalla 2022-06-12 a las 19 54 43" src="https://user-images.githubusercontent.com/101390716/173246555-38e86bc3-0f51-4562-b74f-e62ea349c02e.png">
+
+El juego termina cuando el jugador consigue llegar a la salida.
+# Estadísticas de juego
 
 
 
