@@ -1,3 +1,8 @@
+¡¡Muy importante!! Este programa está hecho en un Mac para que acepte los códigos de colores ANSI en windows,
+se tiene que ejecutar como administrador el siguiente comando:
+**reg add HKEY_CURRENT_USER\Console /v VirtualTerminalLevel /t REG_DWORD /d 0x00000001 /f**
+
+
 ¡Bienvenidos a la wiki de inside out!
 Este juego cuenta con tres funcionalidades distintas que están relacionadas entre sí y que explicaran a continuación:
 1. Creación del laberinto.
