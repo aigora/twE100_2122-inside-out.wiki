@@ -59,7 +59,7 @@ El programa leerá el fichero seleccionado y comenzará el juego. El jugador, re
 El juego termina cuando el jugador consigue llegar a la salida.
 # ESTADÍSTICAS DE JUEGO
 En la parte de historial de juego, que se accede desde el menú pulsando la letra h, el jugador podrá ver el número de movimientos que ha necesitado para resolver cada laberinto en el último intento y cuál ha sido su record de movimientos para cada laberinto (el historial de juego viene dado por la estructura estadisticas). Si se desea eliminar el historial de juego se podrá hacer pulsando la letra f. 
-El historial está vacío por defecto y se irá rellenando a medida que el jugador valla completando los laberintos.
+El historial está vacío por defecto y se va rellenando en el fichero Estadistica.csv a medida que el jugador va completando los laberintos.
 
 
 # LIBRERÍAS DEL PROGRAMA
